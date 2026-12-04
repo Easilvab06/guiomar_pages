@@ -1,4 +1,4 @@
-import{a as e}from"./motion-60UNJKgq.js";import{c as t,d as n,f as r,g as i,l as ee,m as a,o as te,s as ne,u as re}from"./index-Bc_pVgSB.js";import{A as ie,C as ae,D as oe,F as o,I as s,N as se,S as ce,a as le,j as ue,k as de,l as c,v as fe,w as l}from"./three-Dp9RMW3W.js";var pe=`// Seda líquida: malla subdividida desplazada por ruido Simplex 3D con
+import{a as e}from"./motion-60UNJKgq.js";import{c as t,d as n,f as r,g as i,l as ee,m as a,o as te,s as ne,u as re}from"./index-DkVCFCaJ.js";import{A as ie,C as ae,D as oe,F as o,I as s,N as se,S as ce,a as le,j as ue,k as de,l as c,v as fe,w as l}from"./three-Dp9RMW3W.js";var pe=`// Seda líquida: malla subdividida desplazada por ruido Simplex 3D con
 // domain warping + una onda local que sigue al cursor.
 
 uniform float uTime;
